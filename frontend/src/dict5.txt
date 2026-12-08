@@ -1,0 +1,267 @@
+{r} xonasi tahrirlandi|Аудитория {r} изменена|Room {r} updated
+Yangi xona qoʻshildi: {r} ({b}, {n} kishi)|Добавлена аудитория: {r} ({b}, {n} чел.)|Room added: {r} ({b}, {n} people)
+{r} xonasi|Аудитория {r}|Room {r}
+Tizim sozlamalari oʻzgartirildi|Системные настройки изменены|System settings changed
+Parol oʻzgartirildi|Пароль изменён|Password changed
+Murojaatga javob berildi: {s}|Дан ответ на обращение: {s}|Request answered: {s}
+Asosiy|Основное|Main
+Maʼlumot|Информация|Information
+Men|Я|Me
+Boshqa|Другое|Other
+QR-kod|QR-код|QR code
+Kabinet|Кабинет|Account
+Mening klubim|Мой клуб|My club
+Klubim|Мой клуб|My club
+Skaner|Сканер|Scanner
+Boshqaruv|Управление|Management
+Klublarga aʼzo boʻlish va tadbirlarga yozilish uchun tizimga kiring.|Войдите, чтобы вступать в клубы и записываться на мероприятия.|Sign in to join clubs and register for events.
+Koʻrinish|Вид|Display
+Ilovani oʻrnatish|Установить приложение|Install the app
+Boshqaruv paneli|Панель управления|Management panel
+Yoʻriqnoma|Руководство|User guide
+Boʻlimlar|Разделы|Sections
+Yordam|Помощь|Help
+Maxfiylik siyosati|Политика конфиденциальности|Privacy policy
+Murojaat|Обращение|Contact us
+Server rejimi|Серверный режим|Server mode
+Namoyish rejimi: maʼlumotlar shu brauzerda saqlanadi.|Демо-режим: данные хранятся в этом браузере.|Demo mode: data is stored in this browser.
+Ilova sifatida|Как приложение|As an app
+UniClub’ni telefoningiz bosh ekraniga qoʻshing — bildirishnomalar va QR-kod doim qoʻl ostida.|Добавьте UniClub на главный экран телефона — уведомления и QR-код всегда под рукой.|Add UniClub to your phone's home screen — notifications and your QR code always at hand.
+Universitet login, ID raqami yoki email orqali kiring.|Войдите через университетский логин, ID или email.|Sign in with your university login, ID or email.
+Hisobingiz yoʻqmi?|Нет аккаунта?|No account?
+Roʻyxatdan oʻting|Зарегистрируйтесь|Register
+Yangi xabar yoʻq|Новых сообщений нет|No new messages
+Kutilayotgan ishlar|Ожидающие задачи|Pending items
+Murojaatlar|Обращения|Requests
+Soʻnggi harakatlar|Последние действия|Recent activity
+Keyingi tadbirim|Моё следующее мероприятие|My next event
+QR-kodni ochish|Открыть QR-код|Open QR code
+UniClub’ga xush kelibsiz|Добро пожаловать в UniClub|Welcome to UniClub
+Klubni toping va bir tugma bilan aʼzo boʻling|Найдите клуб и вступите одной кнопкой|Find a club and join with one tap
+Tadbirlarga yoziling, QR-kod bilan qatnashing|Записывайтесь на мероприятия, отмечайтесь по QR-коду|Register for events, check in with a QR code
+Ballar toʻplang va rasmiy transkript oling|Набирайте баллы и получайте официальный транскрипт|Earn points and get an official transcript
+Telefonda ilova sifatida ishlating|Пользуйтесь как приложением на телефоне|Use it as an app on your phone
+Universitet login, ID raqami yoki email va parolingizni kiriting.|Введите университетский логин, ID или email и пароль.|Enter your university login, ID or email and password.
+Koʻrsatish|Показать|Show
+Meni eslab qol|Запомнить меня|Remember me
+Parolni unutdingizmi?|Забыли пароль?|Forgot your password?
+Roʻyxatdan oʻtish vaqtincha yopilgan. Yoshlar bilan ishlash boʻlimiga murojaat qiling.|Регистрация временно закрыта. Обратитесь в отдел по работе с молодёжью.|Registration is temporarily closed. Contact the Youth Affairs Office.
+Talaba sifatida hisob yarating. Klub sardori va administrator rollarini Yoshlar bilan ishlash boʻlimi beradi.|Создайте аккаунт студента. Роли старосты и администратора назначает отдел по работе с молодёжью.|Create a student account. The Youth Affairs Office assigns club leader and administrator roles.
+Parolni takrorlang|Повторите пароль|Repeat password
+{a} bilan tanishdim va roziman|Я ознакомился(ась) с документом «{a}» и согласен(на)|I have read and agree to the {a}
+Hisobingiz bormi?|Уже есть аккаунт?|Already have an account?
+Parolni tiklash|Восстановление пароля|Reset password
+Hisobingizga bogʻlangan emailni kiriting — parolni tiklash havolasini yuboramiz.|Введите email вашего аккаунта — мы отправим ссылку для восстановления пароля.|Enter your account email — we'll send a password reset link.
+Havolani yuborish|Отправить ссылку|Send link
+Kirish sahifasiga qaytish|Вернуться ко входу|Back to sign in
+Kod har {n} soniyada yangilanadi, eski kod yoki skrinshot qabul qilinmaydi.|Код обновляется каждые {n} секунд, старый код или скриншот не принимается.|The code refreshes every {n} seconds; old codes and screenshots are rejected.
+Tahrirlash|Изменить|Edit
+Sizga hali klub biriktirilmagan.|За вами пока не закреплён клуб.|No club is assigned to you yet.
+{n} kishi|{n} чел.|{n} people
+Xonalar roʻyxati|Список аудиторий|Room list
+Bino|Здание|Building
+Barcha binolar|Все здания|All buildings
+Xona|Аудитория|Room
+Sigʻimi|Вместимость|Capacity
+Yopiq|Закрыта|Closed
+Ochish|Открыть|Open
+Xonani tahrirlash|Изменить аудиторию|Edit room
+Yangi xona qoʻshish|Добавить аудиторию|Add a room
+Xona nomi yoki raqami|Название или номер аудитории|Room name or number
+Sigʻimi (kishi)|Вместимость (чел.)|Capacity (people)
+Jihozlar|Оборудование|Equipment
+Proyektor, doska|Проектор, доска|Projector, whiteboard
+Qoʻshish|Добавить|Add
+Javob kutilmoqda|Ожидает ответа|Awaiting reply
+Javob berildi|Ответ дан|Answered
+Javob|Ответ|Reply
+Javob matni|Текст ответа|Reply text
+Javob yuborish|Отправить ответ|Send reply
+Murojaatlar yoʻq|Обращений нет|No requests
+Xayrli tong|Доброе утро|Good morning
+Xayrli kun|Добрый день|Good afternoon
+Xayrli kech|Добрый вечер|Good evening
+Yozilgan tadbirlar|Записи на мероприятия|Registered events
+{n} soatdan keyin|через {n} ч.|in {n} h
+{n} kundan keyin|через {n} дн.|in {n} days
+Tezkor amallar|Быстрые действия|Quick actions
+Yozilgan tadbirlarim|Мои записи на мероприятия|My registered events
+{n} ta ariza koʻrib chiqilmoqda|Заявок на рассмотрении: {n}|{n} applications under review
+Klublarim eʼlonlari|Объявления моих клубов|My clubs' announcements
+{n} ta tadbir admin tasdigʻida|Мероприятий на утверждении: {n}|{n} events awaiting approval
+{c} klubi sardori|Староста клуба {c}|Leader of {c}
+Hammasi bajarilgan|Всё сделано|All done
+Klub tadbirlari|Мероприятия клуба|Club events
+Soʻnggi arizalar|Последние заявки|Latest applications
+Faollik past: {a}/100|Низкая активность: {a}/100|Low activity: {a}/100
+Byudjetning {p}% sarflangan|Израсходовано {p}% бюджета|{p}% of budget spent
+Kutilayotgan arizalar|Ожидающие заявки|Pending requests
+Ochiq murojaatlar|Открытые обращения|Open requests
+Diqqat talab qiladi|Требует внимания|Needs attention
+Hammasi joyida|Всё в порядке|All good
+Faolligingiz boʻyicha toʻliq hisobot|Полный отчёт о вашей активности|Full report on your activity
+Oylar boʻyicha ballar|Баллы по месяцам|Points by month
+Har bir hisobotni Excel (CSV) yoki PDF koʻrinishida yuklab olish mumkin.|Каждый отчёт можно скачать в Excel (CSV) или PDF.|Each report can be downloaded as Excel (CSV) or PDF.
+Universitet boʻyicha statistika, klub hisobotlari va eksport.|Статистика университета, отчёты клубов и экспорт.|University statistics, club reports and exports.
+Klub statistikasi, oylik hisobot va shaxsiy faolligingiz.|Статистика клуба, ежемесячный отчёт и ваша активность.|Club statistics, monthly report and your own activity.
+Shaxsiy faollik hisoboti va rasmiy maʼlumotnoma.|Отчёт о личной активности и официальная справка.|Personal activity report and official transcript.
+Rasmni oʻzgartirish|Сменить фото|Change photo
+Rasmni oʻchirish|Удалить фото|Remove photo
+JPG yoki PNG. Rasm avtomatik kichraytiriladi.|JPG или PNG. Фото уменьшается автоматически.|JPG or PNG. The photo is resized automatically.
+Telefon raqami|Номер телефона|Phone number
+Parolni oʻzgartirish|Смена пароля|Change password
+Joriy parol|Текущий пароль|Current password
+Yangi parol (kamida 8 belgi)|Новый пароль (минимум 8 символов)|New password (at least 8 characters)
+Yangi parolni takrorlang|Повторите новый пароль|Repeat new password
+Parolni yangilash|Обновить пароль|Update password
+Seanslar|Сеансы|Sessions
+Barcha qurilmalardan chiqish uchun quyidagi tugmani bosing.|Нажмите кнопку ниже, чтобы выйти из системы.|Press the button below to sign out.
+Interfeys tili|Язык интерфейса|Interface language
+Mavzu|Тема|Theme
+Shrift oʻlchami|Размер шрифта|Font size
+Yuqori kontrastli rejim (koʻrish qobiliyati zaif foydalanuvchilar uchun)|Высококонтрастный режим (для слабовидящих)|High-contrast mode (for low-vision users)
+Ilova oʻrnatilgan|Приложение установлено|App installed
+Tizim sozlamalari|Системные настройки|System settings
+Universitet nomi|Название университета|University name
+Semestr boshlanishi|Начало семестра|Semester start
+Semestr tugashi|Конец семестра|Semester end
+Ruxsat etilgan email domeni (ixtiyoriy)|Разрешённый домен email (необязательно)|Allowed email domain (optional)
+Bir talaba uchun klublar chegarasi|Максимум клубов на студента|Max clubs per student
+QR-kod amal qilish vaqti (soniya)|Срок действия QR-кода (сек.)|QR code lifetime (seconds)
+Yangi talabalar roʻyxatdan oʻtishi ochiq|Регистрация новых студентов открыта|New student registration is open
+Tadbirlarni avtomatik tasdiqlash|Автоматически утверждать мероприятия|Auto-approve events
+Profil, xavfsizlik, bildirishnomalar va koʻrinish sozlamalari.|Профиль, безопасность, уведомления и внешний вид.|Profile, security, notifications and display settings.
+UniClub’dan foydalanish boʻyicha qadamma-qadam koʻrsatmalar.|Пошаговые инструкции по работе с UniClub.|Step-by-step instructions for using UniClub.
+Javob topilmadimi?|Не нашли ответ?|Didn't find an answer?
+Murojaat yuboring|Отправьте обращение|Send us a request
+Shaxsiy maʼlumotlaringiz qanday yigʻilishi, saqlanishi va himoya qilinishi haqida.|Как собираются, хранятся и защищаются ваши персональные данные.|How your personal data is collected, stored and protected.
+Savol, taklif yoki muammo boʻyicha Yoshlar bilan ishlash boʻlimiga yozing. Javob shu yerda va bildirishnoma orqali keladi.|Напишите в отдел по работе с молодёжью вопрос, предложение или о проблеме. Ответ придёт здесь и в уведомлениях.|Write to the Youth Affairs Office with a question, suggestion or problem. The reply arrives here and as a notification.
+Yangi murojaat|Новое обращение|New request
+Xabar matni|Текст сообщения|Message
+Mening murojaatlarim|Мои обращения|My requests
+Ilova oʻrnatildi|Приложение установлено|App installed
+UniClub’ni telefoningizga ilova sifatida oʻrnating|Установите UniClub как приложение на телефон|Install UniClub as an app on your phone
+Eslatma: oʻrnatish sayt oʻz domeningizda (https) ochilganda ishlaydi.|Примечание: установка работает, когда сайт открыт на вашем домене (https).|Note: installing works when the site is opened on your own domain (https).
+Faollik hisoboti|Отчёт об активности|Activity report
+Yashirish|Скрыть|Hide
+Klublar roʻyxati|Список клубов|Club list
+Tadbirlar va qatnashuv|Мероприятия и посещаемость|Events and attendance
+Parollar mos kelmadi.|Пароли не совпадают.|Passwords don't match.
+Maxfiylik siyosatiga rozilik bering.|Подтвердите согласие с политикой конфиденциальности.|Please accept the privacy policy.
+Xona nomini kiriting.|Введите название аудитории.|Enter a room name.
+Binoni kiriting.|Укажите здание.|Enter a building.
+Sigʻim 1 dan katta boʻlsin.|Вместимость должна быть больше 0.|Capacity must be at least 1.
+Xabar matnini kiriting.|Введите текст сообщения.|Enter a message.
+Internet aloqasi tiklandi|Подключение к интернету восстановлено|Back online
+Internet aloqasi yoʻq — oxirgi saqlangan maʼlumotlar koʻrsatilmoqda|Нет подключения к интернету — показаны последние сохранённые данные|You're offline — showing the last saved data
+iPhone’da: “Ulashish” → “Bosh ekranga qoʻshish” orqali ilova sifatida oʻrnating|На iPhone: «Поделиться» → «На экран „Домой“», чтобы установить как приложение|On iPhone: “Share” → “Add to Home Screen” to install as an app
+Laboratoriya|Лаборатория|Laboratory
+Klub hisobotlari|Отчёты клубов|Club reports
+Eksport|Экспорт|Export
+Oylik hisobot|Ежемесячный отчёт|Monthly report
+Mening faolligim|Моя активность|My activity
+Byudjet boʻyicha hisobot|Отчёт по бюджету|Budget report
+Xavfsizlik|Безопасность|Security
+Koʻrinish va ilova|Вид и приложение|Display and app
+Qiziqishlar|Интересы|Interests
+Yangi eʼlonlar|Новые объявления|New announcements
+Oddiy|Обычный|Normal
+Katta|Крупный|Large
+Juda katta|Очень крупный|Extra large
+Tizimga mos|Как в системе|System default
+Hisobotlar boʻlimida statistika va Excel/PDF eksport.|В разделе «Отчёты» — статистика и экспорт в Excel/PDF.|Statistics and Excel/PDF export in the Reports section.
+Parollar shifrlangan (bcrypt) holda saqlanadi, ulanish HTTPS orqali, QR-kodlar vaqt bilan cheklangan va imzolangan. Barcha muhim amallar harakatlar jurnaliga yoziladi.|Пароли хранятся в зашифрованном виде (bcrypt), соединение — по HTTPS, QR-коды ограничены по времени и подписаны. Все важные действия записываются в журнал.|Passwords are stored hashed (bcrypt), connections use HTTPS, and QR codes are time-limited and signed. All important actions are written to the activity log.
+Savollar boʻyicha Yoshlar bilan ishlash boʻlimiga murojaat qiling: uniclub@uni.uz.|По вопросам обращайтесь в отдел по работе с молодёжью: uniclub@uni.uz.|For questions, contact the Youth Affairs Office: uniclub@uni.uz.
+Xonalar va binolar|Аудитории и здания|Rooms and buildings
+Kirish yoki roʻyxatdan oʻtish|Вход или регистрация|Sign in or register
+Universitet ID raqami yoki email bilan kiring. Hisobingiz boʻlmasa, “Roʻyxatdan oʻtish” sahifasida yarating.|Войдите по ID студента или email. Если аккаунта нет, создайте его на странице «Регистрация».|Sign in with your student ID or email. If you don't have an account, create one on the “Register” page.
+Qiziqishlarni belgilash|Выбор интересов|Choose your interests
+Sozlamalar → Qiziqishlar. Bosh sahifadagi klub tavsiyalari shunga qarab tuziladi.|Настройки → Интересы. По ним подбираются рекомендации клубов на главной.|Settings → Interests. Club recommendations on the home page are based on them.
+Klubga aʼzo boʻlish|Вступление в клуб|Joining a club
+Klublar katalogida klubni tanlang va “Aʼzo boʻlish” yoki “Aʼzolik arizasi yuborish” tugmasini bosing.|Выберите клуб в каталоге и нажмите «Вступить» или «Подать заявку на вступление».|Pick a club in the catalog and press “Join” or “Apply to join”.
+Tadbirga yozilish|Запись на мероприятие|Registering for an event
+Tadbirlar taqvimidan tadbirni oching va “Roʻyxatdan oʻtish”ni bosing. Oʻrin boʻlmasa, kutish roʻyxatiga yoziling.|Откройте мероприятие в календаре и нажмите «Записаться». Если мест нет, встаньте в лист ожидания.|Open the event in the calendar and press “Register”. If it's full, join the waitlist.
+QR-kod bilan qatnashish|Отметка по QR-коду|Checking in with a QR code
+Tadbirga kelganda “Mening QR-kodim” sahifasini oching va kodni sardorga koʻrsating.|На мероприятии откройте «Мой QR-код» и покажите код старосте.|At the event, open “My QR code” and show it to the club leader.
+Ball va transkript|Баллы и транскрипт|Points and transcript
+Ballar avtomatik qoʻshiladi. Hisobotlar boʻlimida rasmiy maʼlumotnomani PDF qilib oling.|Баллы начисляются автоматически. Официальную справку в PDF получите в разделе «Отчёты».|Points are added automatically. Get the official transcript as a PDF in Reports.
+Klub sahifasini toʻldirish|Заполнение страницы клуба|Filling in the club page
+Mening klubim → Klub sahifasi: tavsif, uchrashuv vaqti, aʼzolik shartlari va rasmlar.|Мой клуб → Страница клуба: описание, время встреч, условия членства и фото.|My club → Club page: description, meeting time, membership requirements and photos.
+Arizalarni koʻrib chiqish|Рассмотрение заявок|Reviewing applications
+Aʼzolar boʻlimida arizani qabul qiling yoki rad eting, aʼzolarga lavozim bering.|В разделе «Участники» принимайте или отклоняйте заявки, назначайте должности.|In Members, accept or reject applications and assign positions.
+Tadbirlar boʻlimida forma toʻldiring — tadbir admin tasdigʻidan keyin taqvimda chiqadi.|Заполните форму в разделе «Мероприятия» — мероприятие появится в календаре после утверждения.|Fill in the form under Events — the event appears in the calendar after admin approval.
+Xona bron qilish boʻlimida sanani tanlang va boʻsh vaqtni bosing. Sigʻim tadbir oʻrinlaridan kam boʻlmasin.|В разделе «Бронирование аудиторий» выберите дату и свободное время. Вместимость не должна быть меньше числа мест.|In Room booking, choose a date and a free slot. The room's capacity must cover the event's seats.
+Qatnashuvni qayd etish|Отметка посещаемости|Recording attendance
+QR skanerlash boʻlimida kamerani yoqing yoki kodni qoʻlda kiriting.|В разделе «Сканирование QR» включите камеру или введите код вручную.|In QR scanning, turn on the camera or enter the code manually.
+Byudjet va hisobot|Бюджет и отчёт|Budget and report
+Xarajat soʻrovini yuboring, oy oxirida Hisobotlar boʻlimidan oylik hisobotni yuboring.|Отправляйте запросы на расходы, а в конце месяца — ежемесячный отчёт из раздела «Отчёты».|Send expense requests, and at the end of the month send the monthly report from Reports.
+Arizalarni tasdiqlash|Утверждение заявок|Approving requests
+Boshqaruv → Arizalar: yangi klublar, tadbirlar, mablagʻ, xona bron va hisobotlar bir joyda.|Управление → Заявки: новые клубы, мероприятия, средства, бронирования и отчёты в одном месте.|Management → Requests: new clubs, events, funds, room bookings and reports in one place.
+Xonalarni boshqarish|Управление аудиториями|Managing rooms
+Xonalar va binolar boʻlimida yangi xona qoʻshing: nomi, binosi, sigʻimi va jihozlari.|В разделе «Аудитории и здания» добавьте аудиторию: название, здание, вместимость и оборудование.|Under Rooms and buildings, add a room: name, building, capacity and equipment.
+Klub va foydalanuvchilar|Клубы и пользователи|Clubs and users
+Sardorni belgilang, rollarni oʻzgartiring, kerak boʻlsa foydalanuvchini bloklang.|Назначайте старост, меняйте роли, при необходимости блокируйте пользователей.|Assign leaders, change roles and block users when needed.
+Moderatsiya va murojaatlar|Модерация и обращения|Moderation and requests
+Shikoyat qilingan eʼlon va sharhlarni koʻrib chiqing, talabalar murojaatlariga javob bering.|Рассматривайте жалобы на объявления и отзывы, отвечайте на обращения студентов.|Review reported posts and reviews, and answer students' requests.
+Sozlamalar → Tizim sozlamalari: semestr sanalari, roʻyxatdan oʻtish, ball qoidalari.|Настройки → Системные настройки: даты семестра, регистрация, правила баллов.|Settings → System settings: semester dates, registration, points rules.
+Hisobotlar → “Rasmiy maʼlumotnoma (PDF)”. Hujjatni chop etish yoki PDF sifatida saqlash mumkin.|Отчёты → «Официальная справка (PDF)». Документ можно распечатать или сохранить в PDF.|Reports → “Official transcript (PDF)”. You can print it or save it as a PDF.
+Parolimni unutdim|Я забыл пароль|I forgot my password
+Kirish sahifasidagi “Parolni unutdingizmi?” havolasini bosing va emailingizni kiriting.|Нажмите «Забыли пароль?» на странице входа и введите email.|Press “Forgot your password?” on the sign-in page and enter your email.
+Qanday maʼlumotlar yigʻiladi|Какие данные собираются|What data is collected
+Ism, talaba ID raqami, email, fakultet va kurs; profil rasmi va telefon (ixtiyoriy); klub aʼzoligi, tadbirlarda qatnashuv va ballar.|Имя, ID студента, email, факультет и курс; фото профиля и телефон (по желанию); членство в клубах, посещение мероприятий и баллы.|Name, student ID, email, faculty and year; profile photo and phone (optional); club membership, event attendance and points.
+Nima uchun ishlatiladi|Для чего используются|What it's used for
+Klublar va tadbirlarni boshqarish, qatnashuvni qayd etish, faollik reytingi va rasmiy maʼlumotnomani tayyorlash, bildirishnomalar yuborish uchun.|Для управления клубами и мероприятиями, учёта посещаемости, рейтинга активности, официальной справки и уведомлений.|To run clubs and events, record attendance, build the activity ranking and official transcript, and send notifications.
+Kim koʻra oladi|Кто видит данные|Who can see it
+Boshqa talabalar faqat ismingiz, fakultetingiz, ballaringiz va rasmingizni koʻradi. Klub sardori faqat oʻz klubi aʼzolari maʼlumotlarini, Yoshlar bilan ishlash boʻlimi esa tizim maʼlumotlarini koʻradi.|Другие студенты видят только ваше имя, факультет, баллы и фото. Староста видит данные только участников своего клуба, отдел по работе с молодёжью — данные системы.|Other students see only your name, faculty, points and photo. A club leader sees only their own members' data; the Youth Affairs Office sees system data.
+Himoya|Защита|Protection
+Sizning huquqlaringiz|Ваши права|Your rights
+Maʼlumotlaringizni Sozlamalar boʻlimida oʻzgartirishingiz, hisobni oʻchirishni Murojaat orqali soʻrashingiz mumkin.|Вы можете изменить данные в Настройках и запросить удаление аккаунта через Обращение.|You can change your data in Settings and request account deletion via Contact us.
+Klub va aʼzolik|Клубы и членство|Clubs and membership
+Ballar va transkript|Баллы и транскрипт|Points and transcript
+Texnik muammo|Техническая проблема|Technical problem
+Taklif|Предложение|Suggestion
+Kompyuter sinfi|Компьютерный класс|Computer lab
+Zal|Зал|Hall
+Oʻquv zali|Читальный зал|Study hall
+Studiya|Студия|Studio
+Ochiq maydon|Открытая площадка|Outdoor area
+Klub topish|Найти клуб|Find a club
+Transkript (PDF)|Транскрипт (PDF)|Transcript (PDF)
+Hisobotlarim|Мои отчёты|My reports
+Murojaat yuborish|Отправить обращение|Send a request
+Hisobot yuborish|Отправить отчёт|Send report
+Xona qoʻshish|Добавить аудиторию|Add a room
+Umumiy eʼlon|Общее объявление|General announcement
+Bu ID raqami bilan hisob mavjud.|Аккаунт с этим ID уже существует.|An account with this ID already exists.
+Faqat @{d} domenidagi email qabul qilinadi.|Принимается только email на домене @{d}.|Only email addresses on @{d} are accepted.
+Bir talaba koʻpi bilan {n} ta klubga aʼzo boʻlishi mumkin.|Студент может состоять не более чем в {n} клубах.|A student can join at most {n} clubs.
+{r} xonasiga koʻpi bilan {n} kishi sigʻadi.|Аудитория {r} вмещает не более {n} человек.|Room {r} holds at most {n} people.
+Tadbir yaratildi|Мероприятие создано|Event created
+Bu nomdagi xona allaqachon mavjud.|Аудитория с таким названием уже существует.|A room with this name already exists.
+Xona saqlandi|Аудитория сохранена|Room saved
+Xona qoʻshildi|Аудитория добавлена|Room added
+Xona ochildi|Аудитория открыта|Room opened
+Xona yopildi|Аудитория закрыта|Room closed
+yopildi|закрыта|closed
+Profil yangilandi|Профиль обновлён|Profile updated
+Joriy parol notoʻgʻri.|Неверный текущий пароль.|The current password is wrong.
+Parol yangilandi|Пароль обновлён|Password updated
+Profil rasmi yangilandi|Фото профиля обновлено|Profile photo updated
+Profil rasmi oʻchirildi|Фото профиля удалено|Profile photo removed
+Murojaatingiz yuborildi. Javob bildirishnoma orqali keladi.|Обращение отправлено. Ответ придёт в уведомлениях.|Your request was sent. The reply will come as a notification.
+Javob yuborildi|Ответ отправлен|Reply sent
+Yangi murojaat|Новое обращение|New request
+Murojaatingizga javob|Ответ на ваше обращение|Reply to your request
+Agar bu email roʻyxatdan oʻtgan boʻlsa, parolni tiklash havolasi yuborildi.|Если этот email зарегистрирован, мы отправили ссылку для восстановления пароля.|If this email is registered, a password reset link has been sent.
+Juda koʻp urinish. 15 daqiqadan soʻng qayta urinib koʻring.|Слишком много попыток. Повторите через 15 минут.|Too many attempts. Try again in 15 minutes.
+Juda koʻp soʻrov. Birozdan soʻng urinib koʻring.|Слишком много запросов. Повторите чуть позже.|Too many requests. Try again shortly.
+Nomaʼlum amal|Неизвестное действие|Unknown action
+Rasm formati yoki hajmi notoʻgʻri|Неверный формат или размер изображения|Invalid image format or size
+Server xatosi. Birozdan soʻng qayta urinib koʻring.|Ошибка сервера. Повторите попытку позже.|Server error. Please try again shortly.
+Ruxsat berilmagan|Доступ запрещён|Access denied
+Talaba uchun|Для студента|For students
+Klub sardori uchun|Для старосты клуба|For club leaders
+Administrator uchun|Для администратора|For administrators
+Yangi klub ochish arizalari|Заявки на открытие клубов|New club applications
+Mablagʻ soʻrovlari|Запросы средств|Funding requests
+Reyting|Рейтинг|Ranking

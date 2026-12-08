@@ -1,0 +1,30 @@
+# Render Blueprint: GitHub repodan avtomatik deploy
+services:
+  - type: web
+    name: uniclub
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: production
+      - key: TZ
+        value: Asia/Tashkent
+      - key: DATABASE_URL        # Supabase -> Project Settings -> Database -> Connection string (URI)
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: QR_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD      # birinchi ishga tushishda admin (S0042) paroli
+        sync: false
+      - key: DEMO_ACCOUNTS       # true: kirish sahifasida namoyish hisoblari koʻrinadi
+        value: "true"
+      - key: AUTO_SEED
+        value: "true"

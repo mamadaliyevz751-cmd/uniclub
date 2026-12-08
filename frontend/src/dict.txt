@@ -1,0 +1,819 @@
+hozirgina|только что|just now
+{n} daqiqa oldin|{n} мин. назад|{n} min ago
+{n} soat oldin|{n} ч. назад|{n} h ago
+soʻm|сум|UZS
+Brauzer xotirasi toʻldi: oxirgi oʻzgarishlar saqlanmasligi mumkin|Память браузера заполнена: последние изменения могут не сохраниться|Browser storage is full: recent changes may not be saved
+Tizim|Система|System
+Yopish|Закрыть|Close
+Tasdiqlang|Подтвердите|Please confirm
+Ha, davom etish|Да, продолжить|Yes, continue
+Bekor qilish|Отмена|Cancel
+Talabalar klublari, toʻgaraklar va tadbirlar|Студенческие клубы, кружки и мероприятия|Student clubs, societies and events
+Yorugʻ rejim|Светлая тема|Light mode
+Qorongʻi rejim|Тёмная тема|Dark mode
+Kontrast|Контраст|Contrast
+Klub, tadbir yoki eʼlonni qidirish|Поиск клуба, события или объявления|Search clubs, events or announcements
+Qidirish|Найти|Search
+Asosiy mazmunga oʻtish|Перейти к основному содержанию|Skip to main content
+Shaxsiy kabinet|Личный кабинет|My account
+Klub sardori paneli|Панель старосты клуба|Club leader panel
+Admin panel|Админ-панель|Admin panel
+Bildirishnomalar|Уведомления|Notifications
+Chiqish|Выйти|Sign out
+Kirish|Войти|Sign in
+Universitet talabalar klublari, toʻgaraklar va tadbirlar ekotizimi. Talabalar, klub sardorlari va Yoshlar bilan ishlash boʻlimi xodimlari uchun.|Экосистема студенческих клубов, кружков и мероприятий университета. Для студентов, старост клубов и сотрудников отдела по работе с молодёжью.|The university ecosystem of student clubs, societies and events. For students, club leaders and Youth Affairs Office staff.
+Talabalar uchun|Студентам|For students
+Klublar katalogi|Каталог клубов|Club catalog
+Tadbirlar taqvimi|Календарь мероприятий|Events calendar
+Faollik reytingi|Рейтинг активности|Activity ranking
+Mening QR-kodim|Мой QR-код|My QR code
+Platforma|Платформа|Platform
+Platforma haqida|О платформе|About the platform
+Eʼlonlar lentasi|Лента объявлений|Announcements
+Telefonga ilova sifatida oʻrnatish|Установить как приложение на телефон|Install as an app on your phone
+Namuna maʼlumotlarni tiklash|Восстановить демо-данные|Restore sample data
+Aloqa|Контакты|Contact
+Yoshlar bilan ishlash boʻlimi|Отдел по работе с молодёжью|Youth Affairs Office
+Bosh bino, 1-qavat, 104-xona|Главный корпус, 1-й этаж, каб. 104|Main building, 1st floor, room 104
+Prototip: klublar, ismlar va raqamlar namuna sifatida toʻqilgan.|Прототип: клубы, имена и цифры вымышлены для примера.|Prototype: clubs, names and figures are made up as samples.
+Yoʻl|Навигация|Breadcrumb
+Bosh sahifa|Главная|Home
+Boʻsh oʻrin yoʻq|Мест нет|No seats left
+Boʻsh oʻrin: {n}|Свободно мест: {n}|Seats left: {n}
+Faoliyati toʻxtatilgan|Деятельность приостановлена|Suspended
+Siz aʼzosiz|Вы участник|You are a member
+Ariza koʻrib chiqilmoqda|Заявка на рассмотрении|Application under review
+Ochiq aʼzolik|Открытое членство|Open membership
+Ariza orqali|По заявке|By application
+Tasdiq kutilmoqda|Ожидает утверждения|Awaiting approval
+Yakunlangan|Завершено|Finished
+Roʻyxatdan oʻtgansiz|Вы записаны|You are registered
+Kutish roʻyxatida|В листе ожидания|On the waitlist
+Uchrashuvlar|Встречи|Meetings
+Aʼzolar soni|Количество участников|Number of members
+{n} nafar|{n} чел.|{n} people
+faollik|активность|activity
+Batafsil|Подробнее|Details
+Sevimlilardan olib tashlash|Убрать из избранного|Remove from favourites
+Sevimlilarga qoʻshish|В избранное|Add to favourites
+Bu amal uchun tizimga kiring|Для этого действия войдите в систему|Sign in to do this
+Ruxsat berilmagan|Доступ запрещён|Access denied
+Bu sahifa faqat “{r}” roli uchun ochiq. Har bir foydalanuvchi faqat oʻz roliga ruxsat etilgan sahifa va amallardan foydalana oladi.|Эта страница доступна только для роли «{r}». Каждый пользователь может пользоваться только страницами и действиями, разрешёнными для его роли.|This page is only available to the “{r}” role. Each user can only use the pages and actions allowed for their role.
+Tizimga kirish|Вход в систему|Sign in
+Tizimga kiring|Войдите в систему|Please sign in
+Bu sahifani koʻrish uchun universitet login, ID raqami yoki email orqali tizimga kiring.|Чтобы открыть эту страницу, войдите через университетский логин, ID или email.|To view this page, sign in with your university login, ID or email.
+UniClub — universitet talabalar klublari, toʻgaraklar va tadbirlar ekotizimi|UniClub — экосистема студенческих клубов, кружков и мероприятий университета|UniClub — the university ecosystem of student clubs, societies and events
+Talaba oʻziga mos klubni topadi, aʼzo boʻladi, tadbirlarda qatnashadi va faolligi rasmiy reytingda aks etadi. Klub sardorlari esa aʼzolar, tadbirlar, byudjet va xonalarni bitta tizimda boshqaradi.|Студент находит подходящий клуб, вступает в него, участвует в мероприятиях, а его активность отражается в официальном рейтинге. Старосты клубов управляют участниками, мероприятиями, бюджетом и аудиториями в одной системе.|Students find the right club, join, take part in events, and their activity shows in the official ranking. Club leaders manage members, events, budget and rooms in one system.
+Roʻyxatdan oʻtish / Kirish|Регистрация / Вход|Register / Sign in
+Klub yoki tadbirni toping|Найдите клуб или мероприятие|Find a club or event
+Kalit soʻz|Ключевое слово|Keyword
+Nomi yoki kalit soʻz|Название или ключевое слово|Name or keyword
+Yoʻnalish|Направление|Category
+Barcha yoʻnalishlar|Все направления|All categories
+Faol klublar|Активные клубы|Active clubs
+Aʼzo talabalar|Студентов-участников|Student members
+Yaqin tadbirlar|Ближайшие мероприятия|Upcoming events
+Fakultetlar|Факультеты|Faculties
+Xush kelibsiz, {n}!|Добро пожаловать, {n}!|Welcome, {n}!
+Keyingi tadbiringiz: {e}, {d}.|Ваше следующее мероприятие: {e}, {d}.|Your next event: {e}, {d}.
+Siz hali hech qaysi tadbirga yozilmagansiz.|Вы пока не записаны ни на одно мероприятие.|You haven't registered for any events yet.
+Barcha tadbirlar|Все мероприятия|All events
+Sizga tavsiya etilgan klublar|Рекомендуемые клубы|Recommended clubs
+Qiziqishlaringiz asosida: {i}.|По вашим интересам: {i}.|Based on your interests: {i}.
+Tizimga kiring va qiziqishlaringizni belgilang — tavsiyalar shunga qarab tuziladi.|Войдите и отметьте свои интересы — рекомендации будут подобраны по ним.|Sign in and choose your interests — recommendations are based on them.
+{n} aʼzo|{n} участн.|{n} members
+Eʼlonlar|Объявления|Announcements
+Barcha eʼlonlar|Все объявления|All announcements
+Yoʻnalishlar|Направления|Categories
+{n} ta klub|{n} клуб.|{n} clubs
+Siz tizimdasiz|Вы вошли в систему|You are signed in
+Tizimga kirgan har bir foydalanuvchiga rol biriktiriladi va u faqat oʻz roliga ruxsat etilgan sahifa va amallardan foydalana oladi.|Каждому вошедшему пользователю назначается роль, и он может пользоваться только страницами и действиями, разрешёнными для этой роли.|Every signed-in user is assigned a role and can only use the pages and actions allowed for that role.
+Universitet login, ID raqami yoki email|Университетский логин, ID или email|University login, ID or email
+Parol|Пароль|Password
+Namoyish uchun hisoblar|Демо-аккаунты|Demo accounts
+parol|пароль|password
+Talaba|Студент|Student
+Klub sardori|Староста клуба|Club leader
+Administrator|Администратор|Administrator
+Roʻyxatdan oʻtish|Зарегистрироваться|Register
+Familiya, ism|Фамилия, имя|Last name, first name
+Talaba ID raqami|ID студента|Student ID
+Fakultet|Факультет|Faculty
+Kurs|Курс|Year
+Parol (kamida 8 belgi)|Пароль (минимум 8 символов)|Password (at least 8 characters)
+Ilmiy, sport, debat, madaniy, IT va ijtimoiy klublar.|Научные, спортивные, дебатные, культурные, IT и социальные клубы.|Academic, sports, debate, cultural, IT and social clubs.
+Yangi klub ochish taklifi|Предложить новый клуб|Propose a new club
+Filtrlash|Фильтры|Filters
+Barchasi|Все|All
+Uchrashuv kuni|День встреч|Meeting day
+Istalgan|Любой|Any
+Aʼzolik turi|Тип членства|Membership type
+Ochiq|Открытое|Open
+50 gacha|до 50|up to 50
+100 dan koʻp|более 100|over 100
+Faollik darajasi|Уровень активности|Activity level
+Yuqori|Высокий|High
+Oʻrta|Средний|Medium
+Past|Низкий|Low
+Filtrlarni tozalash|Сбросить фильтры|Clear filters
+Saralash|Сортировка|Sort
+Mashhurlik boʻyicha|По популярности|By popularity
+Reyting boʻyicha|По рейтингу|By rating
+Faollik boʻyicha|По активности|By activity
+Nomi boʻyicha|По названию|By name
+Topildi: {n} ta klub|Найдено клубов: {n}|Found: {n} clubs
+Tanlangan filtrlar boʻyicha klub topilmadi. Filtrlarni oʻzgartiring yoki tozalang.|По выбранным фильтрам клубы не найдены. Измените или сбросьте фильтры.|No clubs match these filters. Change or clear the filters.
+Yana koʻrsatish ({n})|Показать ещё ({n})|Show more ({n})
+Klubdan chiqish|Выйти из клуба|Leave club
+Aʼzo boʻlish|Вступить|Join
+Aʼzolik arizasi yuborish|Подать заявку на вступление|Apply to join
+Sevimlilarda|В избранном|In favourites
+Klub faoliyati Yoshlar bilan ishlash boʻlimi tomonidan vaqtincha toʻxtatilgan. Yangi aʼzolik va tadbirlar qabul qilinmaydi.|Деятельность клуба временно приостановлена отделом по работе с молодёжью. Новые участники и мероприятия не принимаются.|The club has been temporarily suspended by the Youth Affairs Office. New members and events are not accepted.
+Klub haqida|О клубе|About the club
+Yoʻnalishi|Направление|Category
+Maqsadi|Цель|Goal
+Ilmiy rahbari|Научный руководитель|Faculty advisor
+Sardori|Староста|Leader
+Uchrashuv vaqtlari|Время встреч|Meeting times
+Uchrashuv joyi|Место встреч|Meeting place
+Aʼzolik shartlari|Условия членства|Membership requirements
+Rasmlar|Фотографии|Photos
+Hozircha rejalashtirilgan tadbir yoʻq.|Пока нет запланированных мероприятий.|No events planned yet.
+Oʻtgan tadbirlar|Прошедшие мероприятия|Past events
+Klub eʼlonlari|Объявления клуба|Club announcements
+Eʼlonlar yoʻq.|Объявлений нет.|No announcements.
+Aʼzolik|Членство|Membership
+Bu klubga aʼzolik ochiq: tugmani bossangiz, darhol aʼzo boʻlasiz.|Членство в клубе открытое: нажмите кнопку — и вы сразу станете участником.|Membership is open: press the button and you join right away.
+Bu klubga ariza orqali qabul qilinadi. Ariza holatini shaxsiy kabinetda kuzatishingiz mumkin.|В клуб принимают по заявке. Статус заявки можно отслеживать в личном кабинете.|This club accepts members by application. You can track the status in your account.
+Administrator klubga aʼzo boʻlmaydi.|Администратор не вступает в клубы.|Administrators don't join clubs.
+Klub statistikasi|Статистика клуба|Club statistics
+Aʼzolar|Участники|Members
+Tadbirlar bahosi|Оценка мероприятий|Event rating
+Semestrdagi tadbirlar|Мероприятий за семестр|Events this semester
+Tadbirlarga onlayn roʻyxatdan oʻting. Boʻsh oʻrinlar soni roʻyxatdan oʻtish paytida darhol yangilanadi.|Записывайтесь на мероприятия онлайн. Число свободных мест обновляется сразу при записи.|Register for events online. The number of free seats updates instantly as people sign up.
+Tadbir yaratish|Создать мероприятие|Create event
+Tadbirlarni filtrlash|Фильтр мероприятий|Filter events
+Sanadan|С даты|From
+Sanagacha|По дату|To
+Turi|Тип|Type
+Klub|Клуб|Club
+Joy|Место|Place
+Faqat boʻsh oʻrin borlari|Только со свободными местами|Only with free seats
+Sana boʻyicha|По дате|By date
+Oldingi oy|Предыдущий месяц|Previous month
+Keyingi oy|Следующий месяц|Next month
+Oldingi hafta|Предыдущая неделя|Previous week
+Keyingi hafta|Следующая неделя|Next week
+Hafta tadbirlari|Мероприятия недели|This week's events
+Oldingi kun|Предыдущий день|Previous day
+Keyingi kun|Следующий день|Next day
+Kun tadbirlari|Мероприятия дня|Events of the day
+Bu davrda tadbir yoʻq.|В этот период мероприятий нет.|No events in this period.
+Tadbir administrator tasdigʻini kutmoqda|Мероприятие ожидает утверждения администратором|The event is awaiting administrator approval
+Tadbir yakunlangan|Мероприятие завершено|The event has ended
+Roʻyxatdan oʻtish uchun tizimga kiring|Войдите, чтобы записаться|Sign in to register
+Roʻyxatdan chiqish|Отменить запись|Cancel registration
+Siz kutish roʻyxatidasiz. Navbatingiz: {n}|Вы в листе ожидания. Ваша очередь: {n}|You're on the waitlist. Your position: {n}
+Kutish roʻyxatidan chiqish|Выйти из листа ожидания|Leave the waitlist
+Roʻyxatdan oʻtish muddati tugagan|Срок записи истёк|Registration is closed
+Kutish roʻyxatiga yozilish|Встать в лист ожидания|Join the waitlist
+Oʻrin boʻshasa, navbatdagi talabaga avtomatik beriladi va xabar yuboriladi.|Если место освободится, оно автоматически перейдёт следующему в очереди, и ему придёт уведомление.|If a seat frees up, it goes automatically to the next person in line, who gets a notification.
+Tashkilotchi|Организатор|Organizer
+Tadbir maʼlumotlari|Сведения о мероприятии|Event details
+Nomi|Название|Name
+Sanasi|Дата|Date
+Joyi|Место|Place
+Oʻrinlar soni|Количество мест|Number of seats
+Roʻyxatdan oʻtish muddati|Срок записи|Registration deadline
+Tashkilotchi klub|Клуб-организатор|Organizing club
+Baho va fikrlar|Оценки и отзывы|Ratings and reviews
+Oʻrtacha baho: {a} ({n} ta fikr)|Средняя оценка: {a} (отзывов: {n})|Average rating: {a} ({n} reviews)
+Oʻrtacha baho: {a}|Средняя оценка: {a}|Average rating: {a}
+Hali baholanmagan|Ещё нет оценок|Not rated yet
+Bahoyingiz|Ваша оценка|Your rating
+Baho|Оценка|Rating
+Fikringiz|Ваш отзыв|Your review
+Fikr qoldirish|Оставить отзыв|Leave a review
+Baho va fikrni faqat tadbirda qatnashgan talabalar qoldira oladi.|Оценки и отзывы могут оставлять только участники мероприятия.|Only students who attended can leave a rating and review.
+Baho va fikr tadbir yakunlangandan soʻng qoldiriladi.|Оценки и отзывы можно оставить после окончания мероприятия.|Ratings and reviews open after the event ends.
+Shikoyat|Пожаловаться|Report
+Hozircha fikrlar yoʻq.|Отзывов пока нет.|No reviews yet.
+Band oʻrinlar|Занято мест|Seats taken
+Boʻsh oʻrinlar|Свободных мест|Seats left
+Kutish roʻyxatida: {n}|В листе ожидания: {n}|On the waitlist: {n}
+Sevimli tadbirlardan olib tashlash|Убрать из избранных мероприятий|Remove from favourite events
+Sevimli tadbirlarga qoʻshish|Добавить в избранные мероприятия|Add to favourite events
+Taqvimga qoʻshish (.ics)|Добавить в календарь (.ics)|Add to calendar (.ics)
+Tadbirda ishtirok shaxsiy QR-kod orqali qayd etiladi. Ballar faqat haqiqiy qatnashuv tasdiqlangandan soʻng qoʻshiladi.|Участие в мероприятии отмечается по личному QR-коду. Баллы начисляются только после подтверждения реального присутствия.|Attendance is recorded with your personal QR code. Points are added only after real attendance is confirmed.
+Aʼzo boʻlgan klublar va universitet boʻyicha yangiliklar, tadbirlar, eʼlonlar.|Новости, мероприятия и объявления ваших клубов и университета.|News, events and announcements from your clubs and the university.
+Eʼlon joylash|Опубликовать объявление|Post an announcement
+Eʼlon matni|Текст объявления|Announcement text
+Kimga|Кому|Audience
+Universitet boʻyicha umumiy|Общее для университета|University-wide
+Klub aʼzolariga|Участникам клуба|Club members
+Barcha talabalarga|Всем студентам|All students
+Joylash|Опубликовать|Post
+Muhim|Важно|Important
+Tadbir sahifasi|Страница мероприятия|Event page
+Shikoyat qilish|Пожаловаться|Report
+Aʼzo boʻlgan klublaringizda hali eʼlon yoʻq.|В ваших клубах пока нет объявлений.|Your clubs haven't posted any announcements yet.
+Yangi tadbir, ariza natijasi va tadbir eslatmalari sayt va Telegram bot orqali yuboriladi.|Новые мероприятия, результаты заявок и напоминания приходят на сайт и в Telegram-бот.|New events, application results and reminders are sent on the site and via the Telegram bot.
+Bildirishnomalarim|Мои уведомления|My notifications
+Moderatsiya|Модерация|Moderation
+Nomaqbul eʼlon yoki sharhni “Shikoyat qilish” tugmasi orqali administratorga yuboring.|Неуместное объявление или отзыв отправьте администратору кнопкой «Пожаловаться».|Send an inappropriate post or review to the administrator with the “Report” button.
+Kod notoʻgʻri formatda|Неверный формат кода|Invalid code format
+Kod soxta: imzo mos kelmadi|Поддельный код: подпись не совпала|Forged code: signature mismatch
+Kod muddati oʻtgan (skrinshot yoki eski kod)|Код просрочен (скриншот или старый код)|Code expired (screenshot or old code)
+Talaba topilmadi|Студент не найден|Student not found
+Foydalanuvchi bloklangan|Пользователь заблокирован|User is blocked
+QR-kod yuklanmoqda…|Загрузка QR-кода…|Loading QR code…
+Tadbirga kelganingizda QR-kodni klub sardoriga koʻrsating.|Покажите QR-код старосте клуба, когда придёте на мероприятие.|Show the QR code to the club leader when you arrive at the event.
+Shaxsiy QR-kod|Личный QR-код|Personal QR code
+Kod yangilanishiga|До обновления кода|Code refreshes in
+soniya|сек.|s
+Kodni matn koʻrinishida koʻrsatish|Показать код текстом|Show the code as text
+Nusxalash|Копировать|Copy
+Namoyish uchun: bu matnni sardor panelidagi “QR skanerlash” maydoniga qoʻyib tekshirish mumkin.|Для демонстрации: вставьте этот текст в поле «Сканирование QR» в панели старосты.|For the demo: paste this text into the “QR scanning” field in the leader panel.
+Keyingi tadbir|Следующее мероприятие|Next event
+QR-kod himoyasi|Защита QR-кода|QR code protection
+Har bir talabaning QR-kodi shaxsiy va vaqt bilan cheklangan.|QR-код каждого студента личный и ограничен по времени.|Each student's QR code is personal and time-limited.
+Kod har 30 soniyada yangilanadi, eski kod yoki skrinshot qabul qilinmaydi.|Код обновляется каждые 30 секунд, старый код или скриншот не принимается.|The code refreshes every 30 seconds; old codes and screenshots are rejected.
+Bitta tadbirda bir talaba faqat bir marta qayd etiladi.|На одном мероприятии студент отмечается только один раз.|A student can be checked in only once per event.
+Skanerlanganda ishtirok darhol qayd etiladi va ballar avtomatik qoʻshiladi.|При сканировании участие сразу фиксируется, а баллы начисляются автоматически.|On scanning, attendance is recorded instantly and points are added automatically.
+Ijtimoiy faollik reytingi (Co-curricular transcript): tadbirlarda qatnashish, klub aʼzoligi, tadbir tashkil etish va yutuqlar uchun ballar.|Рейтинг общественной активности (Co-curricular transcript): баллы за участие в мероприятиях, членство в клубах, организацию мероприятий и достижения.|Co-curricular activity ranking: points for attending events, club membership, organizing events and achievements.
+Oʻrin|Место|Rank
+Jami ball|Всего баллов|Total points
+Ball|Баллы|Points
+siz|вы|you
+Ball berish qoidalari|Правила начисления баллов|Points rules
+Ballar faqat haqiqiy qatnashuv tasdiqlangandan soʻng qoʻshiladi.|Баллы начисляются только после подтверждения реального участия.|Points are added only after real attendance is confirmed.
+Sizning natijangiz|Ваш результат|Your result
+Universitet boʻyicha oʻrin|Место в университете|University rank
+Shaxsiy faollik sahifasi|Личная страница активности|Personal activity page
+Koʻrib chiqilmoqda|На рассмотрении|Under review
+Qabul qilindi|Принято|Accepted
+Rad etildi|Отклонено|Rejected
+Ariza tarixi|История заявки|Application history
+Shaxsiy maʼlumotlar|Личные данные|Personal details
+F.I.Sh.|Ф.И.О.|Full name
+ID raqami|ID|ID
+Rol|Роль|Role
+Qisqacha|Кратко|Summary
+Aʼzo boʻlgan klublar|Клубы|Clubs joined
+Qatnashgan tadbirlar|Посещённые мероприятия|Events attended
+Toʻplangan ballar|Набранные баллы|Points earned
+Reytingdagi oʻrin|Место в рейтинге|Ranking position
+Lavozim|Должность|Position
+Aʼzo boʻlgan sana|Дата вступления|Joined on
+Boshqarish|Управлять|Manage
+Siz hali hech qaysi klubga aʼzo emassiz.|Вы пока не состоите ни в одном клубе.|You haven't joined any clubs yet.
+Roʻyxatdan oʻtgan tadbirlar|Мероприятия, на которые вы записаны|Events you registered for
+Tadbir|Мероприятие|Event
+Sana|Дата|Date
+Yoʻq|Нет|None
+Kutish roʻyxatidagi tadbirlar|Мероприятия в листе ожидания|Waitlisted events
+navbat: {n}|очередь: {n}|position: {n}
+Qatnashgan tadbirlar tarixi|История посещённых мероприятий|Attended events history
+Yuborilgan sana|Дата подачи|Submitted on
+Holati|Статус|Status
+Arizalar yoʻq|Заявок нет|No applications
+Yangi klub ochish takliflarim|Мои предложения новых клубов|My new club proposals
+Yangi klub tashkil qilish uchun Yoshlar bilan ishlash boʻlimiga ariza bering. Kamida 10 nafar talaba va ilmiy rahbar kerak.|Чтобы создать новый клуб, подайте заявку в отдел по работе с молодёжью. Нужны минимум 10 студентов и научный руководитель.|To start a new club, apply to the Youth Affairs Office. You need at least 10 students and a faculty advisor.
+Ariza berish|Подать заявку|Apply
+Klublardagi lavozimlar|Должности в клубах|Club positions
+Yutuqlar|Достижения|Achievements
+{d} dan|с {d}|since {d}
+Hozircha lavozim yoʻq.|Пока нет должностей.|No positions yet.
+Hozircha yutuq yoʻq.|Пока нет достижений.|No achievements yet.
+Yutuq nishonlari|Значки достижений|Achievement badges
+Ballar tarixi|История баллов|Points history
+Rasmiy maʼlumotnoma (PDF)|Официальная справка (PDF)|Official transcript (PDF)
+Faoliyat|Деятельность|Activity
+Sevimli klublar|Избранные клубы|Favourite clubs
+Sevimli klublar yoʻq. Katalogda “Sevimlilarga qoʻshish” tugmasini bosing.|Избранных клубов нет. Нажмите «В избранное» в каталоге.|No favourite clubs. Press “Add to favourites” in the catalog.
+Sevimli tadbirlar|Избранные мероприятия|Favourite events
+Sevimli tadbirlar yoʻq.|Избранных мероприятий нет.|No favourite events.
+Qiziqishlar (klub tavsiyasi uchun)|Интересы (для рекомендаций клубов)|Interests (for club recommendations)
+Telegram bot|Telegram-бот|Telegram bot
+Bot ulangan: @uniclub_bot|Бот подключён: @uniclub_bot|Bot connected: @uniclub_bot
+Botni ulash uchun Telegram’da @uniclub_bot ni oching va quyidagi kodni yuboring:|Чтобы подключить бота, откройте @uniclub_bot в Telegram и отправьте код:|To connect the bot, open @uniclub_bot in Telegram and send this code:
+Botni uzish|Отключить бота|Disconnect bot
+Kodni yubordim|Я отправил код|I've sent the code
+Saqlash|Сохранить|Save
+{n}-kurs|{n} курс|Year {n}
+{c} — {p}|{c} — {p}|{c} — {p}
+hozirgacha|по настоящее время|present
+Yutuq|Достижение|Achievement
+Faollik maʼlumotnomasi|Справка об активности|Activity transcript
+Faollik sahifasi|Страница активности|Activity page
+Chop etish / PDF saqlash|Печать / сохранить PDF|Print / save as PDF
+Ijtimoiy faollik maʼlumotnomasi|Справка об общественной активности|Co-curricular activity transcript
+Fakultet, kurs|Факультет, курс|Faculty, year
+universitet reytingida {n}-oʻrin|{n}-е место в рейтинге университета|rank {n} in the university
+Klub aʼzoligi, lavozimlar va yutuqlar|Членство в клубах, должности и достижения|Club membership, positions and achievements
+Davr|Период|Period
+Ballar taqsimoti|Распределение баллов|Points breakdown
+Jami|Итого|Total
+Qatnashgan tadbirlar soni|Число посещённых мероприятий|Events attended
+Lavozimlar|Должности|Positions
+Boʻlim boshligʻi|Начальник отдела|Head of office
+M.O.|М.П.|Seal
+Hujjat haqiqiyligini {u} sahifasida {c} kodi orqali tekshirish mumkin.|Подлинность документа можно проверить на {u} по коду {c}.|Verify this document at {u} with code {c}.
+Sayt va Telegram bot orqali yuborilgan xabarlar.|Сообщения с сайта и Telegram-бота.|Messages sent on the site and via the Telegram bot.
+Hammasini oʻqilgan deb belgilash|Отметить все прочитанными|Mark all as read
+Bu turdagi bildirishnoma yoʻq.|Уведомлений этого типа нет.|No notifications of this type.
+Qidiruv natijalari|Результаты поиска|Search results
+“{q}” boʻyicha {n} ta natija|По запросу «{q}» найдено: {n}|{n} results for “{q}”
+Qidiruv soʻzini kiriting.|Введите поисковый запрос.|Enter a search term.
+Klublar|Клубы|Clubs
+Topilmadi|Не найдено|Nothing found
+Tadbirlar|Мероприятия|Events
+Platforma maqsadi|Цель платформы|Platform purpose
+UniClub OTMdagi barcha ilmiy, sport, debat va madaniy klublar faoliyatini bitta joyda boshqarish hamda talabalarni klublarga jalb qilish platformasi. Talaba oʻziga mos klubni topadi, aʼzo boʻladi, tadbirlarda qatnashadi va faolligi rasmiy reytingda aks etadi. Klub sardorlari esa aʼzolar, tadbirlar, byudjet va xonalarni bitta tizimda boshqaradi.|UniClub — платформа для управления деятельностью всех научных, спортивных, дебатных и культурных клубов вуза в одном месте и привлечения студентов в клубы. Студент находит подходящий клуб, вступает, участвует в мероприятиях, а его активность отражается в официальном рейтинге. Старосты управляют участниками, мероприятиями, бюджетом и аудиториями в одной системе.|UniClub is a platform for running all of the university's academic, sports, debate and cultural clubs in one place and bringing students into them. Students find the right club, join, take part in events, and their activity shows in the official ranking. Club leaders manage members, events, budget and rooms in one system.
+Foydalanuvchi rollari|Роли пользователей|User roles
+Imkoniyatlar|Возможности|Capabilities
+Klublarni koʻradi, aʼzo boʻladi, tadbirlarga roʻyxatdan oʻtadi va qatnashadi.|Просматривает клубы, вступает, записывается на мероприятия и участвует.|Browses clubs, joins, registers for events and attends.
+Oʻz klubini boshqaradi: aʼzolar, tadbirlar, eʼlonlar, byudjet va xona bron qilish.|Управляет своим клубом: участники, мероприятия, объявления, бюджет и бронирование аудиторий.|Manages their club: members, events, announcements, budget and room booking.
+Yoshlar bilan ishlash boʻlimi (administrator)|Отдел по работе с молодёжью (администратор)|Youth Affairs Office (administrator)
+Barcha klublar faoliyatini nazorat qiladi, klublarni tasdiqlaydi, byudjet va xonalarni taqsimlaydi.|Контролирует все клубы, утверждает их, распределяет бюджет и аудитории.|Oversees all clubs, approves them, allocates budget and rooms.
+Koʻp soʻraladigan savollar|Частые вопросы|Frequently asked questions
+Ish vaqti: Du–Ju, 9:00–18:00|Часы работы: Пн–Пт, 9:00–18:00|Office hours: Mon–Fri, 9:00–18:00
+Ilova sifatida oʻrnatish|Установить как приложение|Install as an app
+UniClub telefon, planshet va kompyuterda bir xil ishlaydi. Uni bosh ekranga ilova sifatida qoʻshish mumkin.|UniClub одинаково работает на телефоне, планшете и компьютере. Его можно добавить на главный экран как приложение.|UniClub works the same on phone, tablet and computer. You can add it to your home screen as an app.
+Oʻrnatish|Установить|Install
+Sahifa topilmadi|Страница не найдена|Page not found
+Havola eskirgan yoki notoʻgʻri boʻlishi mumkin.|Ссылка могла устареть или быть неверной.|The link may be outdated or wrong.
+Excel (CSV) yuklab olish|Скачать Excel (CSV)|Download Excel (CSV)
+PDF (chop etish)|PDF (печать)|PDF (print)
+Agar brauzer yuklab olishga ruxsat bermasa, “Nusxalash” tugmasi orqali jadvalni Excel’ga qoʻying.|Если браузер не даёт скачать файл, скопируйте таблицу кнопкой «Копировать» и вставьте в Excel.|If the browser blocks the download, use “Copy” and paste the table into Excel.
+Fayl yuklab olindi|Файл скачан|File downloaded
+Yuklab olish bloklandi — “Nusxalash”dan foydalaning|Скачивание заблокировано — используйте «Копировать»|Download blocked — use “Copy”
+Jadval nusxalandi|Таблица скопирована|Table copied
+Ctrl+C bosing|Нажмите Ctrl+C|Press Ctrl+C
+Nusxalab boʻlmadi|Не удалось скопировать|Couldn't copy
+Chop etish bloklandi|Печать заблокирована|Printing blocked
+Yangi arizalar|Новые заявки|New applications
+Byudjet qoldigʻi|Остаток бюджета|Budget remaining
+Bugungi tadbir|Сегодняшнее мероприятие|Today's event
+Kelganlar|Пришли|Checked in
+real vaqtda|в реальном времени|live
+QR skanerlashni ochish|Открыть сканирование QR|Open QR scanning
+Bajarilishi kerak|Нужно сделать|To do
+{n} ta aʼzolik arizasi kutmoqda|Ожидают заявок на вступление: {n}|{n} membership applications waiting
+Koʻrish|Посмотреть|View
+Oylik hisobot hali yuborilmagan|Ежемесячный отчёт ещё не отправлен|Monthly report not sent yet
+Yaratish|Создать|Create
+Hisobot qaytarildi|Отчёт возвращён|Report returned
+Tuzatish|Исправить|Fix
+{n} ta mablagʻ soʻrovi admin tasdigʻida|Запросов средств на утверждении: {n}|{n} funding requests awaiting approval
+Kuzatish|Отслеживать|Track
+Klub sahifasini boshqarish|Управление страницей клуба|Manage club page
+Tavsif|Описание|Description
+Uchrashuv kunlari|Дни встреч|Meeting days
+Vaqti|Время|Time
+Sahifani koʻrish|Открыть страницу|View page
+Rasm qoʻshish (JPG, PNG)|Добавить фото (JPG, PNG)|Add photos (JPG, PNG)
+Oʻchirish|Удалить|Delete
+Hali rasm yuklanmagan. Klub sahifasida namuna rasmlar koʻrsatiladi.|Фото ещё не загружены. На странице клуба показаны примеры.|No photos uploaded yet. The club page shows placeholders.
+Aʼzolik arizalari|Заявки на вступление|Membership applications
+Izoh|Комментарий|Note
+Qaror|Решение|Decision
+Qabul qilish|Принять|Accept
+Rad etish|Отклонить|Reject
+Yangi ariza yoʻq|Новых заявок нет|No new applications
+Koʻrib chiqilgan arizalar|Рассмотренные заявки|Reviewed applications
+Aʼzolar roʻyxati|Список участников|Member list
+Excel / PDF|Excel / PDF|Excel / PDF
+Qatnashuv|Посещаемость|Attendance
+Sardor|Староста|Leader
+Chiqarish|Исключить|Remove
+Boshlanishi|Начало|Starts
+Tugashi|Окончание|Ends
+Tasdiqlashga yuborish|Отправить на утверждение|Submit for approval
+Tadbir Yoshlar bilan ishlash boʻlimi tasdiqlaganidan keyin taqvimda koʻrinadi.|Мероприятие появится в календаре после утверждения отделом по работе с молодёжью.|The event appears in the calendar once the Youth Affairs Office approves it.
+Klub tadbirlari va qatnashuv|Мероприятия клуба и посещаемость|Club events and attendance
+Holat|Статус|Status
+Yozilgan|Записались|Registered
+Kelgan|Пришли|Attended
+Tasdiqlangan|Утверждено|Approved
+Roʻyxat|Список|List
+QR-kodni skanerlash|Сканирование QR-кода|Scan QR code
+Kamera oʻchiq|Камера выключена|Camera off
+Kamerani yoqish|Включить камеру|Turn on camera
+Toʻxtatish|Остановить|Stop
+Yoki kodni qoʻlda kiriting|Или введите код вручную|Or enter the code manually
+Tekshirish|Проверить|Check
+Namuna: boshqa talabani qayd etish|Демо: отметить другого студента|Demo: check in another student
+qatnashchilar|участники|attendees
+Qayd etildi|Отмечен|Checked in
+Bugun va yaqin kunlarda klubingizning tasdiqlangan tadbiri yoʻq.|Сегодня и в ближайшие дни у вашего клуба нет утверждённых мероприятий.|Your club has no approved events today or in the next few days.
+Matn|Текст|Text
+Oʻchirilgan|Удалено|Deleted
+Bitta xonani bir vaqtda ikki marta bron qilib boʻlmaydi.|Одну аудиторию нельзя забронировать дважды на одно время.|A room can't be booked twice for the same time.
+Mening bron arizalarim|Мои заявки на бронирование|My booking requests
+Auditoriya|Аудитория|Room
+Sana, vaqt|Дата, время|Date, time
+Ajratilgan mablagʻ|Выделено средств|Allocated
+Sarflangan|Потрачено|Spent
+Qoldiq|Остаток|Remaining
+Xarajatlar|Расходы|Expenses
+Summa|Сумма|Amount
+Tasdiqlovchi|Кто утвердил|Approved by
+Kutilmoqda|Ожидает|Pending
+Xarajat kiritish yoki mablagʻ soʻrovi|Внести расход или запросить средства|Log an expense or request funds
+Summa (soʻm)|Сумма (сум)|Amount (UZS)
+Yuborish|Отправить|Send
+Har bir xarajat izohi va tasdiqlovchisi bilan saqlanadi.|Каждый расход хранится с комментарием и тем, кто его утвердил.|Every expense is stored with its note and approver.
+Oʻtkazilgan tadbirlar|Проведено мероприятий|Events held
+Oʻrtacha qatnashuv|Средняя посещаемость|Average attendance
+Aʼzolar soni oʻsishi|Рост числа участников|Membership growth
+Tadbirlar boʻyicha qatnashuv|Посещаемость по мероприятиям|Attendance by event
+Maʼlumot yoʻq|Нет данных|No data
+Faoliyat hisobotini yaratish|Создать отчёт о деятельности|Create activity report
+oylik|ежемесячный|monthly
+Kuzgi semestr|Осенний семестр|Fall semester
+Ishtirokchilar|Участники|Participants
+Yangi aʼzolar|Новые участники|New members
+Sarflangan mablagʻ|Израсходовано средств|Funds spent
+Boʻlimga yuborish|Отправить в отдел|Send to the office
+Yuborilgan hisobotlar|Отправленные отчёты|Submitted reports
+Qaytarildi|Возвращено|Returned
+Hali hisobot yuborilmagan.|Отчёты ещё не отправлялись.|No reports submitted yet.
+Siz faqat oʻz klubingiz maʼlumotlarini boshqarasiz.|Вы управляете только данными своего клуба.|You manage only your own club's data.
+Klub sahifasi|Страница клуба|Club page
+Bron qilish|Забронировать|Book
+Boʻsh|Свободно|Free
+Sizniki|Ваша|Yours
+Arizangiz|Ваша заявка|Your request
+Band|Занято|Taken
+Band (ariza)|Занято (заявка)|Taken (request)
+Klublar soni|Количество клубов|Number of clubs
+Klublar va aʼzolar soni dinamikasi|Динамика числа клубов и участников|Clubs and members over time
+Roʻyxatdan oʻtganlar va haqiqatda kelganlar|Записавшиеся и фактически пришедшие|Registered vs actually attended
+Oʻrtacha|В среднем|Average
+Fakultetlar boʻyicha talabalar faolligi|Активность студентов по факультетам|Student activity by faculty
+Eng faol klublar va talabalar|Самые активные клубы и студенты|Most active clubs and students
+Faollik|Активность|Activity
+Klublar boʻyicha byudjet sarfi va qoldigʻi|Расход и остаток бюджета по клубам|Budget spent and remaining by club
+Sarf|Расход|Spent
+Auditoriyalardan foydalanish darajasi|Загруженность аудиторий|Room utilisation
+Taklif etilgan klub|Предлагаемый клуб|Proposed club
+Tashabbuskor|Инициатор|Proposed by
+{n} nafar talaba|{n} студентов|{n} students
+Klub yoki sardor|Клуб или староста|Club or leader
+Amal|Действие|Action
+Toʻxtatilgan|Приостановлен|Suspended
+faol emas|неактивен|inactive
+Sardorni belgilash|Назначить старосту|Assign leader
+Faollashtirish|Активировать|Activate
+Faol|Активен|Active
+Bloklangan|Заблокирован|Blocked
+Bloklash|Заблокировать|Block
+Xarajat soʻrovlari|Запросы на расходы|Expense requests
+Maqsad|Цель|Purpose
+Klubga mablagʻ ajratish|Выделить средства клубу|Allocate funds to a club
+Qoʻshimcha summa (soʻm)|Дополнительная сумма (сум)|Additional amount (UZS)
+Ajratish|Выделить|Allocate
+Xona bron arizalari|Заявки на бронирование аудиторий|Room booking requests
+Auditoriyalar jadvali|Расписание аудиторий|Room schedule
+Tasdiq kutayotgan tadbirlar|Мероприятия на утверждении|Events awaiting approval
+Sana, joy|Дата, место|Date, place
+Oʻrinlar|Места|Seats
+Yangi tadbir yoʻq|Новых мероприятий нет|No new events
+Yaqin tadbirlar nazorati|Контроль ближайших мероприятий|Upcoming events overview
+Band / jami|Занято / всего|Taken / total
+Faollik reytingi ballarini hisoblash qoidalari|Правила начисления баллов рейтинга активности|Activity ranking points rules
+Yangi qiymatlar keyingi qatnashuvlardan boshlab qoʻllanadi.|Новые значения применяются к следующим посещениям.|New values apply from the next check-ins.
+Universitet boʻyicha umumiy eʼlon|Общее объявление для университета|University-wide announcement
+Muhim deb belgilash|Отметить как важное|Mark as important
+Muallif|Автор|Author
+Shikoyatlar|Жалобы|Reports
+Eʼlon|Объявление|Announcement
+Sharh|Отзыв|Review
+Shikoyatlar yoʻq|Жалоб нет|No reports
+Koʻrsatkichlar|Показатели|Figures
+ishtirokchilar|участники|participants
+yangi aʼzolar|новые участники|new members
+sarf|расход|spent
+Talaba, klub, tadbir yoki xarajat|Студент, клуб, мероприятие или расход|Student, club, event or expense
+Kim, qachon va qanday amal bajargani|Кто, когда и какое действие выполнил|Who did what and when
+Vaqt|Время|Time
+Kim|Кто|Who
+Yoshlar bilan ishlash boʻlimi: tizim nazorati.|Отдел по работе с молодёжью: контроль системы.|Youth Affairs Office: system oversight.
+ball|баллов|points
+Byudjet|Бюджет|Budget
+Qoʻshimcha|Дополнительно|Details
+Hech narsa topilmadi.|Ничего не найдено.|Nothing found.
+Ballar qoʻshildi|Баллы начислены|Points added
+{k}: +{p} ball|{k}: +{p} баллов|{k}: +{p} points
+{u} {c} klubiga aʼzo boʻldi|{u} вступил(а) в клуб {c}|{u} joined {c}
+Siz {c} klubiga aʼzo boʻldingiz|Вы вступили в клуб {c}|You joined {c}
+Yangi aʼzolik arizasi|Новая заявка на вступление|New membership application
+{u} {c} klubiga ariza yubordi|{u} подал(а) заявку в клуб {c}|{u} applied to {c}
+Aʼzolik arizasi yuborildi. Holati: koʻrib chiqilmoqda|Заявка отправлена. Статус: на рассмотрении|Application sent. Status: under review
+{c} klubidan chiqmoqchimisiz?|Выйти из клуба {c}?|Leave {c}?
+{u} {c} klubidan chiqdi|{u} вышел(а) из клуба {c}|{u} left {c}
+Siz klubdan chiqdingiz|Вы вышли из клуба|You left the club
+Ha, chiqish|Да, выйти|Yes, leave
+Oʻrin boʻshadi|Место освободилось|A seat opened up
+{e}: kutish roʻyxatidan asosiy roʻyxatga oʻtkazildingiz.|{e}: вы переведены из листа ожидания в основной список.|{e}: you've been moved from the waitlist to the main list.
+Boʻsh oʻrin qolmagan. Kutish roʻyxatiga yozilishingiz mumkin|Мест нет. Можно встать в лист ожидания|No seats left. You can join the waitlist
+Roʻyxatdan oʻtdingiz|Вы записаны|You're registered
+{e} — {d}, {p}. QR-kodingizni kirishda koʻrsating.|{e} — {d}, {p}. Покажите QR-код на входе.|{e} — {d}, {p}. Show your QR code at the entrance.
+{u} “{e}” tadbiriga roʻyxatdan oʻtdi|{u} записался(ась) на «{e}»|{u} registered for “{e}”
+Tadbirga roʻyxatdan oʻtdingiz|Вы записались на мероприятие|You registered for the event
+“{e}” tadbiridan roʻyxatdan chiqmoqchimisiz?|Отменить запись на «{e}»?|Cancel your registration for “{e}”?
+{u} “{e}” tadbiridan roʻyxatdan chiqdi|{u} отменил(а) запись на «{e}»|{u} cancelled registration for “{e}”
+Roʻyxatdan chiqdingiz. Oʻrin kutish roʻyxatidagi navbatdagi talabaga berildi|Запись отменена. Место передано следующему в листе ожидания|Registration cancelled. The seat went to the next person on the waitlist
+Roʻyxatdan chiqdingiz|Запись отменена|Registration cancelled
+Takroriy|Повторно|Duplicate
+{n} allaqachon qayd etilgan|{n} уже отмечен(а)|{n} is already checked in
+Bu talaba allaqachon qayd etilgan — ball qayta berilmaydi|Этот студент уже отмечен — баллы повторно не начисляются|This student is already checked in — no extra points
+{e}: {n} ishtiroki QR orqali qayd etildi|{e}: участие {n} отмечено по QR|{e}: {n} checked in by QR
+roʻyxatdan oʻtmagan edi|не был(а) записан(а)|wasn't registered
+{n}: ishtirok qayd etildi, +{p} ball|{n}: участие отмечено, +{p} баллов|{n}: checked in, +{p} points
+Bu brauzerda kamera orqali skanerlash qoʻllab-quvvatlanmaydi. Kodni qoʻlda kiriting.|Этот браузер не поддерживает сканирование камерой. Введите код вручную.|This browser doesn't support camera scanning. Enter the code manually.
+Kameraga ruxsat berilmadi. Kodni qoʻlda kiriting.|Доступ к камере не разрешён. Введите код вручную.|Camera access denied. Enter the code manually.
+Yangi klub taklifi|Предложение нового клуба|New club proposal
+“{c}” klubini ochish taklifingiz tasdiqlandi.|Ваше предложение открыть клуб «{c}» одобрено.|Your proposal to open “{c}” was approved.
+“{c}” klubini ochish taklifingiz rad etildi.|Ваше предложение открыть клуб «{c}» отклонено.|Your proposal to open “{c}” was rejected.
+“{c}” klub taklifi|Предложение клуба «{c}»|Club proposal “{c}”
+Mablagʻ soʻrovi|Запрос средств|Funding request
+“{t}” ({s}) — {r}|«{t}» ({s}) — {r}|“{t}” ({s}) — {r}
+{c}: “{t}” xarajati|{c}: расход «{t}»|{c}: expense “{t}”
+Xona bron arizasi|Заявка на бронирование аудитории|Room booking request
+{r}, {d} {s} — rad etildi (vaqt band)|{r}, {d} {s} — отклонено (время занято)|{r}, {d} {s} — rejected (time taken)
+{r}, {d} {s} — {st}|{r}, {d} {s} — {st}|{r}, {d} {s} — {st}
+{r} xonasi bron arizasi ({c})|Заявка на аудиторию {r} ({c})|Booking request for {r} ({c})
+Tadbir tasdigʻi|Утверждение мероприятия|Event approval
+“{e}” — {r}|«{e}» — {r}|“{e}” — {r}
+Yangi tadbir|Новое мероприятие|New event
+“{e}” tadbiri|Мероприятие «{e}»|Event “{e}”
+Eʼlon moderatsiyasi|Модерация объявления|Announcement moderation
+qoldirildi|оставлено|kept
+oʻchirildi|удалено|deleted
+Sharh moderatsiyasi|Модерация отзыва|Review moderation
+Qoʻshimcha maʼlumot kiriting|Добавьте недостающие сведения|Please add more details
+Hisobot|Отчёт|Report
+{p} hisoboti — {s}|Отчёт за {p} — {s}|{p} report — {s}
+{c}: {p} hisoboti|{c}: отчёт за {p}|{c}: {p} report
+Qaror saqlandi va harakatlar jurnaliga yozildi|Решение сохранено и записано в журнал действий|Decision saved and written to the activity log
+Tizimdan chiqdingiz|Вы вышли из системы|You've signed out
+Klub nomi|Название клуба|Club name
+Taklif etilayotgan ilmiy rahbar|Предлагаемый научный руководитель|Proposed faculty advisor
+Tashabbuskor talabalar soni|Число студентов-инициаторов|Number of founding students
+Ariza yuborish|Отправить заявку|Submit application
+Sevimli klublarga qoʻshildi|Добавлено в избранные клубы|Added to favourite clubs
+Sevimlilardan olib tashlandi|Удалено из избранного|Removed from favourites
+Sevimli tadbirlarga qoʻshildi|Добавлено в избранные мероприятия|Added to favourite events
+Kutish roʻyxati|Лист ожидания|Waitlist
+{e}: siz kutish roʻyxatidasiz, navbat — {n}.|{e}: вы в листе ожидания, очередь — {n}.|{e}: you're on the waitlist, position {n}.
+Kutish roʻyxatiga yozildingiz|Вы в листе ожидания|You joined the waitlist
+Kutish roʻyxatidan chiqdingiz|Вы вышли из листа ожидания|You left the waitlist
+Eʼlon ustidan shikoyat: {w}|Жалоба на объявление: {w}|Report on an announcement: {w}
+Shikoyatingiz moderatorga yuborildi|Жалоба отправлена модератору|Your report was sent to the moderator
+Taqvim fayli yuklab olindi|Файл календаря скачан|Calendar file downloaded
+Yuklab olish bloklandi|Скачивание заблокировано|Download blocked
+Barcha bildirishnomalar oʻqildi|Все уведомления прочитаны|All notifications marked as read
+Kod nusxalandi|Код скопирован|Code copied
+Ariza natijasi|Результат заявки|Application result
+{c}: arizangiz {r}.|{c}: ваша заявка {r}.|{c}: your application was {r}.
+{c}: {n} arizasi|{c}: заявка {n}|{c}: {n}'s application
+{n} aʼzolikka qabul qilindi|{n} принят(а) в клуб|{n} was accepted
+{n} arizasi rad etildi|Заявка {n} отклонена|{n}'s application was rejected
+{n} klubdan chiqarilsinmi?|Исключить {n} из клуба?|Remove {n} from the club?
+Klub aʼzoligi|Членство в клубе|Club membership
+Siz {c} klubidan chiqarildingiz.|Вы исключены из клуба {c}.|You were removed from {c}.
+{c}: {n} klubdan chiqarildi|{c}: {n} исключен(а)|{c}: {n} removed
+{n} klubdan chiqarildi|{n} исключен(а) из клуба|{n} removed from the club
+Ha, chiqarish|Да, исключить|Yes, remove
+Ishtirokchilar roʻyxati|Список участников|Participant list
+Keldi|Пришёл|Attended
+Roʻyxatdan oʻtgan|Записан|Registered
+Statistika|Статистика|Statistics
+Klublar statistikasi|Статистика клубов|Club statistics
+Harakatlar jurnali|Журнал действий|Activity log
+Bu vaqt allaqachon band|Это время уже занято|That time is already taken
+{c}: {r}, {d} {s}|{c}: {r}, {d} {s}|{c}: {r}, {d} {s}
+{c}: {r} xonasini {d} {s} ga bron qilish arizasi|{c}: заявка на {r}, {d} {s}|{c}: booking request for {r}, {d} {s}
+Bron arizasi yuborildi. Admin tasdigʻini kuting|Заявка на бронирование отправлена. Ожидайте утверждения|Booking request sent. Wait for admin approval
+Barcha roʻyxatdagilar qayd etilgan|Все записавшиеся уже отмечены|Everyone registered is checked in
+Yangi sardor|Новый староста|New leader
+Klub holati|Статус клуба|Club status
+{c}: {s}|{c}: {s}|{c}: {s}
+{c} klubi|Клуб {c}|{c}
+Klub holati yangilandi|Статус клуба обновлён|Club status updated
+{c} klubi faoliyati toʻxtatilsinmi? Yangi aʼzolik va tadbirlar yopiladi.|Приостановить деятельность клуба {c}? Новые вступления и мероприятия будут закрыты.|Suspend {c}? New memberships and events will be closed.
+Ha, toʻxtatish|Да, приостановить|Yes, suspend
+{u} foydalanuvchi|Пользователь {u}|User {u}
+Foydalanuvchi faollashtirildi|Пользователь активирован|User activated
+Foydalanuvchi bloklandi|Пользователь заблокирован|User blocked
+Telegram bot ulandi: @uniclub_bot|Telegram-бот подключён: @uniclub_bot|Telegram bot connected: @uniclub_bot
+Telegram bot uzildi|Telegram-бот отключён|Telegram bot disconnected
+Chop etish bloklandi. Faylni yuklab olib brauzerda oching.|Печать заблокирована. Скачайте файл и откройте в браузере.|Printing is blocked. Download the file and open it in a browser.
+UniClub’ni bosh ekranga qoʻshsangiz, u alohida ilova kabi ochiladi.|Если добавить UniClub на главный экран, он будет открываться как отдельное приложение.|Add UniClub to your home screen and it opens like a separate app.
+Menyu ⋮ → “Ilovani oʻrnatish” yoki “Bosh ekranga qoʻshish”|Меню ⋮ → «Установить приложение» или «Добавить на главный экран»|Menu ⋮ → “Install app” or “Add to Home screen”
+“Ulashish” tugmasi → “Bosh ekranga qoʻshish”|Кнопка «Поделиться» → «На экран „Домой“»|“Share” button → “Add to Home Screen”
+Kompyuter (Chrome, Edge)|Компьютер (Chrome, Edge)|Computer (Chrome, Edge)
+Manzil qatoridagi oʻrnatish belgisini bosing|Нажмите значок установки в адресной строке|Click the install icon in the address bar
+Barcha namuna maʼlumotlar boshlangʻich holatga qaytariladi, siz kiritgan oʻzgarishlar oʻchadi.|Все демо-данные вернутся в исходное состояние, ваши изменения будут удалены.|All sample data returns to its starting state and your changes will be erased.
+Namuna maʼlumotlar tiklandi|Демо-данные восстановлены|Sample data restored
+Ha, tiklash|Да, восстановить|Yes, restore
+Yangi lavozim|Новая должность|New position
+{c}: sizga “{p}” lavozimi berildi.|{c}: вам присвоена должность «{p}».|{c}: you've been given the “{p}” position.
+{c}: {n} — {p}|{c}: {n} — {p}|{c}: {n} — {p}
+Lavozim berildi: {p}|Должность назначена: {p}|Position assigned: {p}
+Sardor rolini berish uchun avval “Klublar va sardorlar” boʻlimida uni klubga sardor qilib belgilang|Чтобы дать роль старосты, сначала назначьте его старостой клуба в разделе «Клубы и старосты»|To give the leader role, first assign them as a club leader under “Clubs and leaders”
+{u} roli: {r}|Роль {u}: {r}|{u}'s role: {r}
+Rol oʻzgartirildi: {r}|Роль изменена: {r}|Role changed: {r}
+Koʻpi bilan 9 ta rasm yuklash mumkin|Можно загрузить не более 9 фото|You can upload up to 9 photos
+Rasmni oʻqib boʻlmadi|Не удалось прочитать фото|Couldn't read the photo
+{c}: {n} ta rasm qoʻshildi|{c}: добавлено фото: {n}|{c}: {n} photos added
+Rasmlar yuklandi|Фото загружены|Photos uploaded
+Login yoki emailni kiriting.|Введите логин или email.|Enter your login or email.
+Parolni kiriting.|Введите пароль.|Enter your password.
+Login yoki parol notoʻgʻri.|Неверный логин или пароль.|Wrong login or password.
+Hisobingiz bloklangan. Yoshlar bilan ishlash boʻlimiga murojaat qiling.|Ваш аккаунт заблокирован. Обратитесь в отдел по работе с молодёжью.|Your account is blocked. Contact the Youth Affairs Office.
+Tizimga kirdi|Вошёл в систему|Signed in
+Familiya va ismni kiriting.|Введите фамилию и имя.|Enter your last and first name.
+ID raqami U va 7 ta raqamdan iborat boʻlishi kerak.|ID должен состоять из буквы U и 7 цифр.|The ID must be U followed by 7 digits.
+Email notoʻgʻri yoki band.|Email неверный или уже занят.|The email is invalid or already in use.
+Parol kamida 8 belgidan iborat boʻlsin.|Пароль должен быть не короче 8 символов.|The password must be at least 8 characters.
+Xush kelibsiz!|Добро пожаловать!|Welcome!
+Qiziqishlaringizni sozlamalarda belgilang — klub tavsiyalari shunga qarab tuziladi.|Отметьте свои интересы в настройках — по ним будут подбираться клубы.|Choose your interests in settings — club recommendations are based on them.
+Yangi foydalanuvchi roʻyxatdan oʻtdi: {u}|Зарегистрирован новый пользователь: {u}|New user registered: {u}
+Klub nomini kiriting.|Введите название клуба.|Enter the club name.
+Maqsadni yozing.|Опишите цель.|Describe the goal.
+Kamida 10 nafar talaba kerak.|Нужно минимум 10 студентов.|At least 10 students are needed.
+Yangi klub taklifi: {c}|Предложение нового клуба: {c}|New club proposal: {c}
+Ariza Yoshlar bilan ishlash boʻlimiga yuborildi|Заявка отправлена в отдел по работе с молодёжью|Application sent to the Youth Affairs Office
+Baho tanlang.|Выберите оценку.|Choose a rating.
+Fikr matnini kiriting.|Введите текст отзыва.|Enter your review.
+“{e}” tadbiriga fikr qoldirildi|Оставлен отзыв о «{e}»|Review left for “{e}”
+Fikringiz qabul qilindi|Ваш отзыв принят|Your review was posted
+Eʼlon matnini kiriting|Введите текст объявления|Enter the announcement text
+Yangi eʼlon|Новое объявление|New announcement
+Eʼlon joylandi|Объявление опубликовано|Announcement posted
+Eʼlon joylandi va bildirishnoma yuborildi|Объявление опубликовано, уведомления отправлены|Announcement posted and notifications sent
+Sozlamalar saqlandi|Настройки сохранены|Settings saved
+Tavsifni kiriting|Введите описание|Enter a description
+{c}: klub sahifasi yangilandi|{c}: страница клуба обновлена|{c}: club page updated
+Klub sahifasi yangilandi|Страница клуба обновлена|Club page updated
+Nomini kiriting.|Введите название.|Enter a name.
+Sana bugundan oldin boʻlmasin.|Дата не может быть раньше сегодняшней.|The date can't be in the past.
+Oʻrinlar soni 1 dan katta boʻlsin.|Количество мест должно быть больше 0.|Seats must be at least 1.
+Roʻyxatdan oʻtish muddati tadbir boshlanishidan oldin boʻlsin.|Срок записи должен быть до начала мероприятия.|The registration deadline must be before the event starts.
+Tadbir tasdigʻi kerak|Нужно утвердить мероприятие|Event needs approval
+{c}: “{e}” tadbiri yaratildi|{c}: создано мероприятие «{e}»|{c}: event “{e}” created
+Tadbir yaratildi va tasdiqlash uchun yuborildi|Мероприятие создано и отправлено на утверждение|Event created and sent for approval
+Izohni kiriting.|Введите комментарий.|Enter a note.
+Summa kamida 1000 soʻm boʻlsin.|Сумма должна быть не меньше 1000 сум.|The amount must be at least 1000 UZS.
+{c}: mablagʻ soʻrovi — {t}|{c}: запрос средств — {t}|{c}: funding request — {t}
+Soʻrov adminga yuborildi|Запрос отправлен администратору|Request sent to the admin
+Yangi hisobot|Новый отчёт|New report
+{c}: hisobot yuborildi|{c}: отчёт отправлен|{c}: report sent
+Hisobot Yoshlar bilan ishlash boʻlimiga yuborildi|Отчёт отправлен в отдел по работе с молодёжью|Report sent to the Youth Affairs Office
+{c}: siz klub sardori etib tayinlandingiz.|{c}: вы назначены старостой клуба.|{c}: you've been appointed club leader.
+{c}: sardor — {n}|{c}: староста — {n}|{c}: leader — {n}
+Sardor belgilandi|Староста назначен|Leader assigned
+{c} klubiga {s} ajratildi.|Клубу {c} выделено {s}.|{s} allocated to {c}.
+{c} klubiga {s} ajratildi|Клубу {c} выделено {s}|{s} allocated to {c}
+Reyting qoidalari oʻzgartirildi|Правила рейтинга изменены|Ranking rules changed
+Qoidalar saqlandi|Правила сохранены|Rules saved
+Oʻrin boʻshadi: “{e}” tadbiriga roʻyxatga olindingiz|Место освободилось: вы записаны на «{e}»|A seat opened up: you're registered for “{e}”
+siyosat|политика|politics
+muhandislik|инженерия|engineering
+texnologiya|технологии|technology
+jamoa|команда|teamwork
+ekologiya|экология|ecology
+fan|наука|science
+ijod|творчество|creativity
+jamiyat|общество|community
+strategiya|стратегия|strategy
+tillar|языки|languages
+tadqiqot|исследования|research
+dasturlash|программирование|programming
+olimpiada|олимпиады|olympiads
+nutq|ораторство|public speaking
+sport|спорт|sports
+sanʼat|искусство|art
+musiqa|музыка|music
+kino|кино|film
+biznes|бизнес|business
+volontyorlik|волонтёрство|volunteering
+Kunlik|День|Day
+Haftalik|Неделя|Week
+Oylik|Месяц|Month
+Mening klublarim|Мои клубы|My clubs
+Universitet|Университет|University
+Universitet boʻyicha|По университету|University
+Fakultet boʻyicha|По факультету|My faculty
+Fakultetlar reytingi|Рейтинг факультетов|Faculty ranking
+Profil|Профиль|Profile
+Klublarim|Мои клубы|My clubs
+Tadbirlarim|Мои мероприятия|My events
+Arizalarim|Мои заявки|My applications
+Sevimlilar|Избранное|Favourites
+Sozlamalar|Настройки|Settings
+Tadbir eslatmasi|Напоминание о мероприятии|Event reminder
+Telegram bot orqali ham yuborish|Дублировать в Telegram-бот|Also send via the Telegram bot
+Joriy semestr|Текущий семестр|Current semester
+Umumiy|Обзор|Overview
+QR skanerlash|Сканирование QR|QR scanning
+Xona bron qilish|Бронирование аудиторий|Room booking
+Klublar va sardorlar|Клубы и старосты|Clubs and leaders
+Foydalanuvchilar|Пользователи|Users
+Reyting qoidalari|Правила рейтинга|Ranking rules
+Qidiruv|Поиск|Search
+Hammasi|Все|All
+Talabalar|Студенты|Students
+Ilmiy|Научные|Academic
+Sport|Спорт|Sports
+Debat|Дебаты|Debate
+Madaniy|Культура|Cultural
+IT|IT|IT
+Ijtimoiy|Социальные|Social
+Mehmon|Гость|Guest
+Tadbirda qatnashish|Участие в мероприятии|Attending an event
+Tadbir tashkil etish|Организация мероприятия|Organizing an event
+Klubdagi lavozim|Должность в клубе|Club position
+Klub aʼzoligi (semestr uchun)|Членство в клубе (за семестр)|Club membership (per semester)
+Yutuq (musobaqa, tanlov)|Достижение (соревнование, конкурс)|Achievement (competition, contest)
+Arizalar|Заявки|Applications
+Eslatmalar|Напоминания|Reminders
+Ballar|Баллы|Points
+Musobaqa|Соревнование|Competition
+Bahs|Дебаты|Debate
+Seminar|Семинар|Seminar
+Master-klass|Мастер-класс|Workshop
+Taqdimot|Презентация|Presentation
+A-101|A-101|A-101
+B-214|B-214|B-214
+C-305|C-305|C-305
+Aktlar zali|Актовый зал|Assembly hall
+Coworking|Коворкинг|Coworking space
+Sport zali|Спортзал|Gym
+Aʼzo|Участник|Member
+Kotib|Секретарь|Secretary
+Sardor oʻrinbosari|Заместитель старосты|Deputy leader
+Kompyuter injiniringi|Компьютерная инженерия|Computer Engineering
+Xalqaro munosabatlar|Международные отношения|International Relations
+Iqtisodiyot|Экономика|Economics
+Jurnalistika|Журналистика|Journalism
+Tabiiy fanlar|Естественные науки|Natural Sciences
+Ekologiya|Экология|Ecology
+Sanʼatshunoslik|Искусствоведение|Art Studies
+Jismoniy madaniyat|Физическая культура|Physical Education
+Matematika|Математика|Mathematics
+Joriy oy|Текущий месяц|This month
+Oʻtgan oy|Прошлый месяц|Last month
+Faol aʼzo|Активный участник|Active member
+2 va undan ortiq klubda aʼzo|Состоит в 2 и более клубах|Member of 2 or more clubs
+10 ta tadbir|10 мероприятий|10 events
+10 ta tadbirda qatnashgan|Посетил(а) 10 мероприятий|Attended 10 events
+25 ta tadbir|25 мероприятий|25 events
+25 ta tadbirda qatnashgan|Посетил(а) 25 мероприятий|Attended 25 events
+Tadbir tashkil etgan|Организовал(а) мероприятие|Organized an event
+Musobaqa gʻolibi|Победитель соревнования|Competition winner
+Musobaqada sovrinli oʻrin|Призовое место в соревновании|Placed in a competition
+Klubga sardorlik qilgan|Был(а) старостой клуба|Led a club
+Klubga qanday aʼzo boʻlaman?|Как вступить в клуб?|How do I join a club?
+Klublar katalogidan klubni tanlang va “Aʼzo boʻlish” yoki “Aʼzolik arizasi yuborish” tugmasini bosing. Ariza holatini shaxsiy kabinetdagi “Arizalarim” boʻlimida kuzating.|Выберите клуб в каталоге и нажмите «Вступить» или «Подать заявку на вступление». Статус заявки смотрите в личном кабинете, в разделе «Мои заявки».|Pick a club in the catalog and press “Join” or “Apply to join”. Track the status under “My applications” in your account.
+Ballar qachon qoʻshiladi?|Когда начисляются баллы?|When are points added?
+Ballar faqat tadbirda QR-kod orqali qatnashuv tasdiqlangandan keyin avtomatik qoʻshiladi.|Баллы начисляются автоматически только после подтверждения участия по QR-коду.|Points are added automatically only after attendance is confirmed by QR code.
+Tadbirda oʻrin qolmagan boʻlsa-chi?|Что делать, если мест не осталось?|What if the event is full?
+Kutish roʻyxatiga yoziling. Kimdir roʻyxatdan chiqsa, oʻrin navbatdagi talabaga avtomatik beriladi va xabar yuboriladi.|Встаньте в лист ожидания. Если кто-то отменит запись, место автоматически перейдёт следующему в очереди, и ему придёт уведомление.|Join the waitlist. If someone cancels, the seat goes automatically to the next person, who gets a notification.
+Faollik maʼlumotnomasini qayerdan olaman?|Где получить справку об активности?|Where do I get my activity transcript?
+Shaxsiy kabinet → Faollik sahifasi → “Rasmiy maʼlumotnoma (PDF)”. Hujjatni chop etish yoki PDF sifatida saqlash mumkin.|Личный кабинет → Страница активности → «Официальная справка (PDF)». Документ можно распечатать или сохранить в PDF.|My account → Activity page → “Official transcript (PDF)”. You can print it or save it as a PDF.
+Yangi klub qanday ochiladi?|Как открыть новый клуб?|How is a new club started?
+Klublar katalogidagi “Yangi klub ochish taklifi” orqali ariza bering. Ariza Yoshlar bilan ishlash boʻlimida koʻrib chiqiladi.|Подайте заявку через «Предложить новый клуб» в каталоге. Её рассмотрит отдел по работе с молодёжью.|Apply via “Propose a new club” in the catalog. The Youth Affairs Office reviews it.
+Ariza yuborildi|Заявка отправлена|Application submitted
+Rad etildi: tinglovdan oʻtilmadi|Отклонено: прослушивание не пройдено|Rejected: audition not passed
+Ochiq — barcha talabalar uchun|Открыто — для всех студентов|Open — for all students
+Barcha fakultetlar|Все факультеты|All faculties
+Kampus hovlisi|Двор кампуса|Campus courtyard
+Kutubxona|Библиотека|Library
+Musiqa xonasi|Музыкальный класс|Music room
+Lab-3|Лаб-3|Lab 3
+2025–2026 oʻquv yili: 20 ta tadbir|2025–2026 учебный год: 20 мероприятий|2025–2026 academic year: 20 events
+Klub arizalari|Заявки клубов|Club proposals
+Xonalar|Аудитории|Rooms
+Eʼlonlar va moderatsiya|Объявления и модерация|Announcements and moderation
+Hisobotlar|Отчёты|Reports
+Python asoslari boʻyicha onlayn test|Онлайн-тест по основам Python|Online Python basics test
+2-kursdan yuqori talabalar, suhbat orqali|Студенты со 2-го курса, по собеседованию|Year 2 and up, by interview
+Gʻoya taqdimoti bilan ariza|Заявка с презентацией идеи|Application with an idea pitch
+Sinov mashgʻuloti orqali|Через пробную тренировку|Through a trial session
+Tinglov orqali|По прослушиванию|By audition
+Fan oʻqituvchisining tavsiyasi|Рекомендация преподавателя|Teacher's recommendation
+Namunaviy maqola bilan ariza|Заявка с примером статьи|Application with a sample article
+Portfolio bilan ariza|Заявка с портфолио|Application with a portfolio
+tasdiqlandi|утверждено|approved
+rad etildi|отклонено|rejected
+qabul qilindi|принято|accepted
+qaytarildi|возвращено|returned
+faoliyati tiklandi|деятельность возобновлена|reactivated
+faoliyati toʻxtatildi|деятельность приостановлена|suspended
+faollashtirildi|активирован|activated
+bloklandi|заблокирован|blocked
+toʻxtatildi|приостановлен|suspended
